@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chef Turkey Kitchen – Home-Cooked Meals, Just Like Mama's</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ───── NAV ───── -->
+  <nav id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="nav-logo">
+        <img src="ite-oralogo.jpg" alt="Chef Turkey Kitchen Logo" class="logo-img" />
+        <div class="logo-text">
+          <span class="logo-name">Chef Turkey Kitchen</span>
+          <span class="logo-tag">Home-cooked meals, just like mama's!</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#catering">Catering</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="https://wa.me/2349070714274" class="nav-cta" target="_blank">
+          <i class="fab fa-whatsapp"></i> Order Now
+        </a></li>
+      </ul>
+      <div class="hamburger" id="hamburger" aria-label="Toggle menu" role="button" tabindex="0">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <ul>
+      <li><a href="#about" class="m-link">About</a></li>
+      <li><a href="#menu" class="m-link">Menu</a></li>
+      <li><a href="#catering" class="m-link">Catering</a></li>
+      <li><a href="#testimonials" class="m-link">Reviews</a></li>
+    </ul>
+    <a href="https://wa.me/2349070714274" class="m-cta" target="_blank">
+      <i class="fab fa-whatsapp"></i> Order on WhatsApp
+    </a>
+  </div>
+
+  <!-- ───── HERO ───── -->
+  <section id="hero">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Authentic Nigerian Home Cooking
+        <span class="badge-dot"></span>
+      </div>
+      <h1 class="hero-title">
+        Home-Cooked Meals,<br><em>Just Like Mama's</em>
+      </h1>
+      <p class="hero-sub">Freshly made with love. Delivered fast.</p>
+      <div class="hero-btns">
+        <a href="https://wa.me/2349070714274" class="btn btn-primary" target="_blank">
+          <i class="fab fa-whatsapp"></i> Order Now
+        </a>
+        <a href="#menu" class="btn btn-outline">
+          <i class="fas fa-utensils"></i> View Menu
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="hero-scroll-line"></div>
+      Scroll
+    </div>
+  </section>
+
+  <!-- ───── ABOUT ───── -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-wrap fade-in">
+          <div class="about-img-frame">
+            <img src="Chef Turkey.jpeg" alt="Chef Turkey Kitchen" />
+          </div>
+          <div class="about-badge">
+            <div class="about-badge-num">100%</div>
+            <div class="about-badge-txt">Fresh &amp; Homemade</div>
+          </div>
+        </div>
+        <div class="about-content fade-in">
+          <div class="section-tag"><i class="fas fa-leaf"></i> Our Story</div>
+          <h2 class="section-title">Meet<br>Chef Turkey</h2>
+          <p>Behind every bowl is a story — one rooted in the warmth of a family kitchen, the smell of fresh palm oil, and the laughter of loved ones gathered around a table. Chef Turkey grew up watching great cooks turn simple ingredients into unforgettable meals.</p>
+          <p>Today, that same passion lives in every dish we prepare. We source the freshest ingredients, cook with time-honoured techniques, and deliver straight to your door — because everyone deserves a meal that feels like home.</p>
+          <div class="about-features">
+            <div class="about-feature">
+              <div class="about-feature-icon"><i class="fas fa-seedling"></i></div>
+              <span>Fresh, quality ingredients — sourced daily</span>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon"><i class="fas fa-heart"></i></div>
+              <span>Cooked with love in every bowl</span>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon"><i class="fas fa-bolt"></i></div>
+              <span>Fast delivery to your doorstep</span>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon"><i class="fas fa-star"></i></div>
+              <span>Authentic Nigerian recipes, always</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── MENU ───── -->
+  <section id="menu">
+    <div class="container">
+      <div class="menu-header fade-in">
+        <div class="section-tag"><i class="fas fa-utensils"></i> Our Menu</div>
+        <h2 class="section-title">What's Cooking Today</h2>
+        <p class="section-sub">Every dish is made fresh — no shortcuts, just real home food bursting with flavour.</p>
+      </div>
+
+      <div class="menu-tabs fade-in">
+        <button class="tab-btn active" data-filter="all">All Dishes</button>
+        <button class="tab-btn" data-filter="rice">Rice &amp; Grains</button>
+        <button class="tab-btn" data-filter="soups">Soups &amp; Stews</button>
+        <button class="tab-btn" data-filter="specials">Chef's Specials</button>
+        <button class="tab-btn" data-filter="breakfast">Breakfast</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+
+        <div class="meal-card fade-in" data-category="rice">
+          <div class="meal-img">
+            <img src="Jollof rice & turkey 3.4L bowl.jpeg" alt="Jollof Rice & Turkey" />
+            <span class="meal-tag">Fan Favourite</span>
+          </div>
+          <div class="meal-body">
+            <h3 class="meal-name">Jollof Rice &amp; Turkey</h3>
+            <p class="meal-desc">Smoky, rich party jollof served with perfectly fried turkey. Packed in a 3/4L bowl — enough to satisfy.</p>
+            <a href="https://wa.me/2349070714274?text=Hello%20Chef%20Turkey!%20I'd%20like%20to%20order%20Jollof%20Rice%20%26%20Turkey%20please." class="meal-order" target="_blank"><i class="fab fa-whatsapp"></i> Order Now</a>
+          </div>
+        </div>
+
+        <div class="meal-card fade-in" data-category="rice">
+          <div class="meal-img">
+            <img src="Fried rice & Fried turkey.jpeg" alt="Fried Rice & Fried Turkey" />
+            <span class="meal-tag">Bestseller</span>
+          </div>
+          <div class="meal-body">
+            <h3 class="meal-name">Fried Rice &amp; Fried Turkey</h3>
+            <p class="meal-desc">Vibrant fried rice loaded with vegetables, served with crispy golden fried turkey wings. A full feast.</p>
+            <a href="https://wa.me/2349070714274?text=Hello%20Chef%20Turkey!%20I'd%20like%20to%20order%20Fried%20Rice%20%26%20Fried%20Turkey%20please." class="meal-order" target="_blank"><i class="fab fa-whatsapp"></i> Order Now</a>
+          </div>
+        </div>
+
+        <div class="meal-card fade-in" data-category="rice">
+          <div class="meal-img">
+            <img src="Titus Fish jollof.jpeg" alt="Titus Fish Jollof" />
+          </div>
+          <div class="meal-body">
+            <h3 class="meal-name">Titus Fish Jollof</h3>
+            <p class="meal-desc">Hearty jollof rice cooked with Titus mackerel for a deeply flavoured, smoky finish. Served with ripe plantain.</p>
+            <a href="https://wa.me/2349070714274?text=Hello%20Chef%20Turkey!%20I'd%20like%20to%20order%20Titus%20Fish%20Jollof%20please." class="meal-order" target="_blank"><i class="fab fa-whatsapp"></i> Order Now</a>
+          </div>
+        </div>
+
+        <div class="meal-card fade-in" data-category="rice">
+          <div class="meal-img">
+            <img src="Rice & Mackerel Fish Stew Paired With Beans & Plantains.jpeg" alt="Rice, Beans & Plantain" />
+          </div>
+          <div class="meal-body">
+            <h3 class="meal-name">Rice, Beans &amp; Mackerel Stew</h3>
+            <p class="meal-desc">White rice layered with beans and diced plantain, served with a rich mackerel fish stew. A full, balanced meal.</p>
+            <a href="https://wa.me/2349070714274?text=Hello%20Chef%20Turkey!%20I'd%20like%20to%20order%20Rice%2C%20Beans%20%26%20Mackerel%20Stew%20please." class="meal-order" target="_blank"><i class="fab fa-whatsapp"></i> Order Now</a>
+          </div>
+        </div>
+
+        <div class="meal-card fade-in" data-category="soups">
+          <div class="meal-img">
+            <img src="Goat meat pepper soup.jpeg" alt="Goat Meat Pepper Soup" />
+            <span class="meal-tag">🔥 Spicy</span>
+          </div>
+          <div class="meal-body">
+            <h3 class="meal-name">Goat Meat Pepper Soup</h3>
+            <p class="meal-desc">Soul-warming, aromatic pepper soup with tender goat meat and fresh spices. Bold, hot, and deeply satisfying.</p>
+            <a href="https://wa.me/2349070714274?text=Hello%20Chef%20Turkey!%20I'd%20like%20to%20order%20Goat%20Meat%20Pepper%20Soup%20please." class="meal-order" target="_blank"><i class="fab fa-whatsapp"></i> Order Now</a>
+          </div>
+        </div>
+
+        <div class="meal-card fade-in" data-category="soups">
+          <div class="meal-img">
+            <img src="Okro Soup.jpeg" alt="Okro Soup" />
+            <span class="meal-tag">Bestseller</span>
+          </div>
+          <div class="meal-body">
+            <h3 class="meal-name">Okro Soup</h3>
+            <p class="meal-desc">Rich, draw okro soup with assorted meat, stockfish, and periwinkle. Best enjoyed with pounded yam or eba.</p>
+            <a href="https://wa.me/2349070714274?text=Hello%20Chef%20Turkey!%20I'd%20like%20to%20order%20Okro%20Soup%20please." class="meal-order" target="_blank"><i class="fab fa-whatsapp"></i> Order Now</a>
+          </div>
+        </div>
+
+        <div class="meal-card fade-in" data-category="soups">
+          <div class="meal-img">
+            <img src="Bitterleaf Soup.jpeg" alt="Bitterleaf Soup" />
+          </div>
+          <div class="meal-body">
+            <h3 class="meal-name">Bitterleaf Soup &amp; Pounded Yam</h3>
+            <p class="meal-desc">Classic Igbo bitterleaf soup — thick, rich, packed with assorted meat. Served with smooth pounded yam.</p>
+            <a href="https://wa.me/2349070714274?text=Hello%20Chef%20Turkey!%20I'd%20like%20to%20order%20Bitterleaf%20Soup%20%26%20Pounded%20Yam%20please." class="meal-order" target="_blank"><i class="fab fa-whatsapp"></i> Order Now</a>
+          </div>
+        </div>
+
+        <div class="meal-card fade-in" data-category="soups">
+          <div class="meal-img">
+            <img src="Boiled Yam & Ripe plantain with Efo Riro.jpeg" alt="Yam with Efo Riro" />
+          </div>
+          <div class="meal-body">
+            <h3 class="meal-name">Yam &amp; Plantain with Efo Riro</h3>
+            <p class="meal-desc">Tender boiled yam and ripe plantain paired with a rich, green-loaded Efo Riro stew. Pure comfort food.</p>
+            <a href="https://wa.me/2349070714274?text=Hello%20Chef%20Turkey!%20I'd%20like%20to%20order%20Yam%20%26%20Efo%20Riro%20please." class="meal-order" target="_blank"><i class="fab fa-whatsapp"></i> Order Now</a>
+          </div>
+        </div>
+
+        <div class="meal-card fade-in" data-category="soups">
+          <div class="meal-img">
+            <img src="Assorted Meat pepper soup with Agidi.jpeg" alt="Assorted Pepper Soup & Agidi" />
+            <span class="meal-tag">🔥 Spicy</span>
+          </div>
+          <div class="meal-body">
+            <h3 class="meal-name">Assorted Pepper Soup &amp; Agidi</h3>
+            <p class="meal-desc">Fiery, fragrant assorted meat pepper soup served alongside chilled Agidi. A match made in Nigerian heaven.</p>
+            <a href="https://wa.me/2349070714274?text=Hello%20Chef%20Turkey!%20I'd%20like%20to%20order%20Assorted%20Pepper%20Soup%20%26%20Agidi%20please." class="meal-order" target="_blank"><i class="fab fa-whatsapp"></i> Order Now</a>
+          </div>
+        </div>
+
+        <div class="meal-card fade-in" data-category="specials">
+          <div class="meal-img">
+            <img src="Spaghetti overload.jpeg" alt="Spaghetti Overload" />
+            <span class="meal-tag">Chef's Special</span>
+          </div>
+          <div class="meal-body">
+            <h3 class="meal-name">Spaghetti Overload</h3>
+            <p class="meal-desc">Generous portion of spicy Nigerian spaghetti loaded with assorted meat, fish, fried egg, and fresh basil.</p>
+            <a href="https://wa.me/2349070714274?text=Hello%20Chef%20Turkey!%20I'd%20like%20to%20order%20Spaghetti%20Overload%20please." class="meal-order" target="_blank"><i class="fab fa-whatsapp"></i> Order Now</a>
+          </div>
+        </div>
+
+        <div class="meal-card fade-in" data-category="specials">
+          <div class="meal-img">
+            <img src="Loaded Spaghetti.jpeg" alt="Loaded Spaghetti" />
+          </div>
+          <div class="meal-body">
+            <h3 class="meal-name">Loaded Spaghetti Bowl</h3>
+            <p class="meal-desc">Crispy noodles stir-fried with mushrooms, peppers, shrimp, and spring onions in a rich savoury sauce.</p>
+            <a href="https://wa.me/2349070714274?text=Hello%20Chef%20Turkey!%20I'd%20like%20to%20order%20Loaded%20Spaghetti%20Bowl%20please." class="meal-order" target="_blank"><i class="fab fa-whatsapp"></i> Order Now</a>
+          </div>
+        </div>
+
+        <div class="meal-card fade-in" data-category="specials">
+          <div class="meal-img">
+            <img src="Singapore Noodles.jpeg" alt="Singapore Noodles" />
+            <span class="meal-tag">New</span>
+          </div>
+          <div class="meal-body">
+            <h3 class="meal-name">Singapore Noodles</h3>
+            <p class="meal-desc">Fine rice vermicelli stir-fried with colourful vegetables, beef, shrimp, and cauliflower. Light yet flavour-packed.</p>
+            <a href="https://wa.me/2349070714274?text=Hello%20Chef%20Turkey!%20I'd%20like%20to%20order%20Singapore%20Noodles%20please." class="meal-order" target="_blank"><i class="fab fa-whatsapp"></i> Order Now</a>
+          </div>
+        </div>
+
+        <div class="meal-card fade-in" data-category="specials">
+          <div class="meal-img">
+            <img src="Abachaaa.jpeg" alt="Abacha" />
+            <span class="meal-tag">Nigerian Classic</span>
+          </div>
+          <div class="meal-body">
+            <h3 class="meal-name">Abacha (African Salad)</h3>
+            <p class="meal-desc">Shredded cassava tossed in palm-oil sauce with garden egg, fresh tomato, fish, and ugba. A true Igbo classic.</p>
+            <a href="https://wa.me/2349070714274?text=Hello%20Chef%20Turkey!%20I'd%20like%20to%20order%20Abacha%20please." class="meal-order" target="_blank"><i class="fab fa-whatsapp"></i> Order Now</a>
+          </div>
+        </div>
+
+        <div class="meal-card fade-in" data-category="specials">
+          <div class="meal-img">
+            <img src="Fried plantain with Asaro.jpeg" alt="Fried Plantain with Asaro" />
+          </div>
+          <div class="meal-body">
+            <h3 class="meal-name">Fried Plantain &amp; Asaro</h3>
+            <p class="meal-desc">Sweet, golden fried plantain served alongside savoury Asaro (yam porridge) and tender meat. Comfort in a plate.</p>
+            <a href="https://wa.me/2349070714274?text=Hello%20Chef%20Turkey!%20I'd%20like%20to%20order%20Fried%20Plantain%20%26%20Asaro%20please." class="meal-order" target="_blank"><i class="fab fa-whatsapp"></i> Order Now</a>
+          </div>
+        </div>
+
+        <div class="meal-card fade-in" data-category="specials">
+          <div class="meal-img">
+            <img src="French Fries with fried egg & fried shrimps.jpeg" alt="French Fries with Egg & Shrimps" />
+          </div>
+          <div class="meal-body">
+            <h3 class="meal-name">Fries, Egg &amp; Fried Shrimps</h3>
+            <p class="meal-desc">Crispy golden fries with fluffy fried egg and spicy shrimps, served with pepper sauce and ketchup.</p>
+            <a href="https://wa.me/2349070714274?text=Hello%20Chef%20Turkey!%20I'd%20like%20to%20order%20Fries%2C%20Egg%20%26%20Shrimps%20please." class="meal-order" target="_blank"><i class="fab fa-whatsapp"></i> Order Now</a>
+          </div>
+        </div>
+
+        <div class="meal-card fade-in" data-category="breakfast">
+          <div class="meal-img">
+            <img src="Fresh Okpa with hot pap and milk.jpeg" alt="Fresh Okpa with Hot Pap" />
+            <span class="meal-tag">Morning Favourite</span>
+          </div>
+          <div class="meal-body">
+            <h3 class="meal-name">Fresh Okpa &amp; Hot Pap</h3>
+            <p class="meal-desc">Steamed Okpa (bambara nut pudding) paired with creamy hot pap drizzled with milk and honey. Pure nostalgia.</p>
+            <a href="https://wa.me/2349070714274?text=Hello%20Chef%20Turkey!%20I'd%20like%20to%20order%20Fresh%20Okpa%20%26%20Hot%20Pap%20please." class="meal-order" target="_blank"><i class="fab fa-whatsapp"></i> Order Now</a>
+          </div>
+        </div>
+
+        <div class="meal-card fade-in" data-category="breakfast">
+          <div class="meal-img">
+            <img src="Moi Moi and Pap.jpeg" alt="Moi Moi and Pap" />
+          </div>
+          <div class="meal-body">
+            <h3 class="meal-name">Moi Moi &amp; Pap</h3>
+            <p class="meal-desc">Silky smooth Moi Moi served with cool, creamy pap sweetened to perfection. A beloved Nigerian breakfast combo.</p>
+            <a href="https://wa.me/2349070714274?text=Hello%20Chef%20Turkey!%20I'd%20like%20to%20order%20Moi%20Moi%20%26%20Pap%20please." class="meal-order" target="_blank"><i class="fab fa-whatsapp"></i> Order Now</a>
+          </div>
+        </div>
+
+        <div class="meal-card fade-in" data-category="breakfast">
+          <div class="meal-img">
+            <img src="Boiled Yam & Peppered Sauce.jpeg" alt="Boiled Yam & Peppered Sauce" />
+          </div>
+          <div class="meal-body">
+            <h3 class="meal-name">Boiled Yam &amp; Peppered Sauce</h3>
+            <p class="meal-desc">Freshly boiled yam slices served with a tangy, spiced onion and pepper sauce. Simple, wholesome, and satisfying.</p>
+            <a href="https://wa.me/2349070714274?text=Hello%20Chef%20Turkey!%20I'd%20like%20to%20order%20Boiled%20Yam%20%26%20Peppered%20Sauce%20please." class="meal-order" target="_blank"><i class="fab fa-whatsapp"></i> Order Now</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── CATERING ───── -->
+  <section id="catering">
+    <div class="container catering-inner">
+      <div class="catering-grid">
+        <div class="catering-content fade-in">
+          <div class="section-tag"><i class="fas fa-calendar-check"></i> Catering &amp; Bulk</div>
+          <h2 class="section-title">We Feed<br>Your Crowd</h2>
+          <p class="section-sub">From intimate family dinners to large corporate events — Chef Turkey Kitchen delivers the warmth of home cooking at any scale.</p>
+          <div class="catering-features">
+            <div class="cat-feature">
+              <div class="cat-icon">🏢</div>
+              <div class="cat-title">Corporate Catering</div>
+              <div class="cat-desc">Team lunches, office events, and boardroom dining sorted.</div>
+            </div>
+            <div class="cat-feature">
+              <div class="cat-icon">🎉</div>
+              <div class="cat-title">Event Catering</div>
+              <div class="cat-desc">Birthdays, weddings, graduations — we make it memorable.</div>
+            </div>
+            <div class="cat-feature">
+              <div class="cat-icon">📦</div>
+              <div class="cat-title">Bulk Orders</div>
+              <div class="cat-desc">Large quantities at great value. Feed many, save more.</div>
+            </div>
+            <div class="cat-feature">
+              <div class="cat-icon">⏱️</div>
+              <div class="cat-title">24hr Preorder</div>
+              <div class="cat-desc">All catering requires a 24-hour advance booking for perfect preparation.</div>
+            </div>
+          </div>
+          <div class="catering-cta">
+            <a href="https://wa.me/2349070714274?text=Hello%20Chef%20Turkey!%20I'd%20like%20to%20book%20catering%20please." class="btn btn-gold" target="_blank">
+              <i class="fas fa-calendar-check"></i> Book Catering
+            </a>
+            <a href="tel:+2349070714274" class="btn btn-white-outline">
+              <i class="fas fa-phone"></i> Call Us
+            </a>
+          </div>
+        </div>
+        <div class="catering-visual fade-in">
+          <div class="cat-img-big">
+            <img src="platter1.jpeg" alt="Catering jollof & Fried rice" />
+          </div>
+          <div class="cat-img-row">
+            <div><img src="platter3.jpeg" alt="Okro soup" /></div>
+            <div><img src="platter2.jpeg" alt="Fried rice" /></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── TESTIMONIALS ───── -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="testi-header fade-in">
+        <div class="section-tag"><i class="fas fa-star"></i> Reviews</div>
+        <h2 class="section-title">What Our Customers Say</h2>
+        <p class="section-sub">Real people, real meals, real love.</p>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card fade-in">
+          <div class="testi-quote">"</div>
+          <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testi-text">The jollof rice took me straight back to my mother's kitchen. The smoky flavour, the perfect seasoning — I honestly cried a little. Chef Turkey is doing the Lord's work!</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:var(--green)">A</div>
+            <div><div class="testi-name">Adaeze O.</div><div class="testi-meta">Lagos Island • Regular Customer</div></div>
+          </div>
+        </div>
+        <div class="testi-card fade-in">
+          <div class="testi-quote">"</div>
+          <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testi-text">We ordered catering for our office end-of-year party and the feedback was amazing. Everyone kept asking who cooked it. Delivery was on time and food was still hot and fresh. 10/10!</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:var(--brown)">K</div>
+            <div><div class="testi-name">Kunle B.</div><div class="testi-meta">Victoria Island • Corporate Client</div></div>
+          </div>
+        </div>
+        <div class="testi-card fade-in">
+          <div class="testi-quote">"</div>
+          <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testi-text">The Okro soup and pounded yam was absolutely divine. Restaurant quality but genuinely tastes homemade. I order every week without fail — my family loves it!</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:var(--gold)">F</div>
+            <div><div class="testi-name">Funmi A.</div><div class="testi-meta">Lekki • Weekly Customer</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── CTA BAND ───── -->
+  <section id="cta-band">
+    <div class="container cta-inner fade-in">
+      <h2 class="cta-title">Craving <em>Real Home Food?</em></h2>
+      <p class="cta-sub">Place your order in seconds. Fresh, hot, and delivered with love.</p>
+      <div class="cta-btns">
+        <a href="https://wa.me/2349070714274?text=Hello%20Chef%20Turkey!%20I'd%20like%20to%20place%20an%20order." class="btn btn-gold" target="_blank">
+          <i class="fab fa-whatsapp"></i> Order on WhatsApp
+        </a>
+        <button class="btn btn-white-outline" id="openModalBtn">
+          <i class="fas fa-clipboard-list"></i> Send Order Form
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── FOOTER ───── -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="ite-oralogo.jpg" alt="Chef Turkey Kitchen" class="footer-logo" />
+          <p class="footer-tagline">🥘 Home-cooked meals, just like mama's!<br>Freshly made with love. Delivered fast.</p>
+          <div class="footer-socials">
+            <a href="https://wa.me/2349070714274" class="social-link" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://www.youtube.com/@Officiacici" class="social-link" target="_blank" title="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="social-link" title="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Quick Links</div>
+          <ul class="footer-links">
+            <li><a href="#about">About Chef Turkey</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#catering">Catering &amp; Bulk</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Contact Us</div>
+          <div class="footer-contact">
+            <a href="tel:+2349070714274"><i class="fas fa-phone"></i> +234 907 071 4274</a>
+            <a href="https://wa.me/2349070714274" target="_blank"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+            <a href="https://www.youtube.com/@Officiacici" target="_blank"><i class="fab fa-youtube"></i> YouTube Channel</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-copy">© 2025 Chef Turkey Kitchen. All rights reserved.</div>
+        <div class="footer-copy">Powered by TataTechSolutions 🍲</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ───── FLOATING WHATSAPP ───── -->
+  <a href="https://wa.me/2349070714274?text=Hello%20Chef%20Turkey!%20I'd%20like%20to%20order%20please." class="whatsapp-float" target="_blank" title="Order on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- ───── ORDER MODAL ───── -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <h3 id="modalTitle">Place Your Order</h3>
+        <button class="modal-close" id="closeModalBtn" aria-label="Close"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label for="fname">Your Name</label>
+          <input type="text" id="fname" placeholder="e.g. Adaeze Johnson" />
+        </div>
+        <div class="form-group">
+          <label for="fphone">Phone Number</label>
+          <input type="tel" id="fphone" placeholder="e.g. 08012345678" />
+        </div>
+        <div class="form-group">
+          <label for="fmeal">What would you like to order?</label>
+          <select id="fmeal">
+            <option value="">-- Select a meal --</option>
+            <option>Jollof Rice &amp; Turkey</option>
+            <option>Fried Rice &amp; Fried Turkey</option>
+            <option>Titus Fish Jollof</option>
+            <option>Goat Meat Pepper Soup</option>
+            <option>Okro Soup</option>
+            <option>Bitterleaf Soup &amp; Pounded Yam</option>
+            <option>Yam &amp; Plantain with Efo Riro</option>
+            <option>Spaghetti Overload</option>
+            <option>Loaded Spaghetti Bowl</option>
+            <option>Singapore Noodles</option>
+            <option>Abacha (African Salad)</option>
+            <option>Fried Plantain &amp; Asaro</option>
+            <option>Fresh Okpa &amp; Hot Pap</option>
+            <option>Moi Moi &amp; Pap</option>
+            <option>Boiled Yam &amp; Peppered Sauce</option>
+            <option>Fries, Egg &amp; Fried Shrimps</option>
+            <option>Rice, Beans &amp; Mackerel Stew</option>
+            <option>Assorted Pepper Soup &amp; Agidi</option>
+            <option>Bulk / Catering Order</option>
+            <option>Other (specify below)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="fdetails">Order Details / Special Instructions</label>
+          <textarea id="fdetails" placeholder="Portion size, dietary needs, delivery address, etc."></textarea>
+        </div>
+        <button class="modal-submit" id="submitOrderBtn">
+          <i class="fab fa-whatsapp"></i> Send Order via WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
